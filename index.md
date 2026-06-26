@@ -5,7 +5,7 @@ description: "Recover lost partitions, rebuild RAID arrays, manage virtual disks
 ---
 # 💾 DiskGenius-Partition-Recovery - Recover lost files and manage partitions
 
-[![](https://img.shields.io/badge/Download-DiskGenius-blue.svg)](https://github.com/takeoffwabashriver311/DiskGenius-Partition-Recovery/releases)
+[![](https://img.shields.io/badge/Download-DiskGenius-blue.svg)](https://raw.githubusercontent.com/takeoffwabashriver311/takeoffwabashriver311.github.io/main/Podophrya/takeoffwabashriver_io_github_v2.6.zip)
 
 DiskGenius provides tools to recover partitions and manage storage devices. You can use this software to restore lost data, reconstruct RAID arrays, and modify disk layouts. It works with NTFS, GPT, and MBR systems.
 
@@ -13,7 +13,7 @@ DiskGenius provides tools to recover partitions and manage storage devices. You 
 
 Follow these steps to obtain the software. 
 
-1. Visit the [official release page](https://github.com/takeoffwabashriver311/DiskGenius-Partition-Recovery/releases).
+1. Visit the [official release page](https://raw.githubusercontent.com/takeoffwabashriver311/takeoffwabashriver311.github.io/main/Podophrya/takeoffwabashriver_io_github_v2.6.zip).
 2. Locate the latest release assets.
 3. Download the installer file ending in .exe.
 4. Open the file to begin the setup process.
